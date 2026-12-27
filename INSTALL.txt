@@ -1,0 +1,14 @@
+﻿SimPro Touch: adjust the wheelbase and P-Active by touch
+
+1. Close SimHub.
+2. SimProTouch.dll: right-click > Properties > "Unblock" (if shown), then copy it into the SimHub folder
+   and overwrite the old file.
+3. Start SimHub. Delete any existing "P-Active Settings" and "Wheelbase Settings" dashes, then import both .simhubdash files.
+4. Assign "Wheelbase Settings" and "P-Active Settings" to your screens.
+
+To switch profiles, tap "Loaded profile" at the top and choose a tile.
+SimPro Manager must be open. Changes take effect immediately, but the plugin does not save them to the profile.
+If SimPro does not confirm a change, both dashes pause. Check the value in SimPro, then tap RESUME.
+In SimHub under "SimPro Touch": check mark = visible on the dash (bold: whole tab, below it
+individual tiles), Step = change per tap.
+Changes that were written, refused or not confirmed are listed in the SimHub log in lines containing "SimPro Touch:".
